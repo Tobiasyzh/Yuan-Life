@@ -11,7 +11,7 @@ public class ClaimBatchRequest {
     @JsonProperty("quote_id")
     private String quoteId;
 
-    /** 同一次领取请求重试时沿用这个值。 */
+    /** 同一次领取请求重试时沿用这个值。*/
     @JsonProperty("request_id")
     private String requestId;
 
